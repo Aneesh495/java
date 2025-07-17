@@ -16,7 +16,7 @@ import java.lang.reflect.Modifier;
  * @version Mar 08, 2024
  */
 
-public class RunLocalTest {
+public class AlgorithmicGraphTheory_MazeTestSuite {
 
     public static void main(String[] args) {
         Result result = JUnitCore.runClasses(TestCase.class);

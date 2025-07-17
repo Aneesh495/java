@@ -2,12 +2,12 @@ import java.io.*;
 import java.net.*;
 import java.util.Scanner;
 
-public class TestClient {
+public class DistributedSystems_SocialNetworkTestClient {
     private Socket socket;
     private PrintWriter out;
     private BufferedReader in;
 
-    public TestClient(String address, int port) {
+    public DistributedSystems_SocialNetworkTestClient(String address, int port) {
         try {
             socket = new Socket(address, port);
             out = new PrintWriter(socket.getOutputStream(), true);
@@ -42,7 +42,7 @@ public class TestClient {
 
     public static void main(String[] args) {
         Scanner scanner = new Scanner(System.in);
-        TestClient client = new TestClient("127.0.0.1", 4242);
+        DistributedSystems_SocialNetworkTestClient client = new DistributedSystems_SocialNetworkTestClient("127.0.0.1", 4242);
 
         // Menu for testing different functionalities
         while (true) {

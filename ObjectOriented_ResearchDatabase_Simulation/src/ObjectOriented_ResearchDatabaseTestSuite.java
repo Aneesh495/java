@@ -19,7 +19,7 @@ import java.lang.reflect.Modifier;
  * @version Feb 20, 2024
  */
 
-public class RunLocalTest {
+public class ObjectOriented_ResearchDatabaseTestSuite {
 
     public static void main(String[] args) {
         Result result = JUnitCore.runClasses(TestCase.class);
